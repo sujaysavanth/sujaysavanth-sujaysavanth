@@ -23,7 +23,7 @@ Passionate about **Machine Learning, Cloud Engineering, and Algorithmic Trading*
 ---
 
 ## Connect with Me  
-- LinkedIn: [linkedin.com/in/sujaygr](https://linkedin.com/in/sujaygr)  
+- LinkedIn: [linkedin.com/in/sujaysavanth](https://www.linkedin.com/in/sujaysavanth/)
 - Email: sgovin42@asu.edu  
 
 ---
