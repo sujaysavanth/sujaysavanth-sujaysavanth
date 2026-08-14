@@ -1,4 +1,4 @@
-# Hi, I'm Sujay Rajashekar  
+# Hi, I'm Sujay Govindappa Rajashekar  
 
 Master’s student in **Data Science & Analytics Engineering @ Arizona State University**  
 Ex-Software Engineer at **Accenture (Google Business Group)** & **Tredence Inc.**  
